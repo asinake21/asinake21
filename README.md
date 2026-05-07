@@ -1,16 +1,59 @@
-## Hi there 👋
+## Hi, I'm Asinake Hailie
 
-<!--
-**asinake21/asinake21** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+A 3rd-year Computer Science student at Bahir Dar University, Ethiopia.  
+I'm a passionate Full-Stack Developer specializing in building robust web and mobile applications, with a strong focus on modern web development.
 
-Here are some ideas to get you started:
+📧 **Email:** asinakehailie00@gmail.com  
+🌐 **Portfolio:** https://my-portfolio-rjt2.vercel.app/
+💻 **GitHub:** https://github.com/asinake21 
+📍 **Location:** Addis Ababa, Ethiopia  
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🚀 Tech Stack
+
+### Frontend
+- React
+- HTML
+- CSS
+- JavaScript
+- Bootstrap
+
+### Backend
+- Node.js
+- Express.js
+- PHP
+
+### Mobile Development
+- Flutter / Dart
+
+### Database
+- MongoDB
+- MySQL
+- SQL
+
+### Tools
+- Git
+- GitHub
+- VS Code
+
+---
+
+## 💡 About Me
+- Passionate about Full-Stack Web Development
+- Interested in Mobile App Development
+- Participated in hackathons and collaborative projects
+- Continuously learning modern technologies and frameworks
+- Strong problem-solving and teamwork skills
+
+---
+
+## 📈 Currently Learning
+- Advanced React Development
+- Flutter Mobile App Development
+- Backend API Development
+
+---
+
+## 🤝 Connect With Me
+Feel free to connect, collaborate, or discuss exciting projects!
